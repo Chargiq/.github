@@ -1,0 +1,43 @@
+name: Bug report
+description: Something in the app, backend or test server does not work
+body:
+  - type: markdown
+    attributes:
+      value: Do not include passwords, activation codes or sign-in codes, and hide them in screenshots.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen again
+      placeholder: |
+        1. Open ...
+        2. Tap ...
+    validations:
+      required: true
+  - type: dropdown
+    id: charger
+    attributes:
+      label: Which charger?
+      options:
+        - Real charger, home Wi-Fi
+        - Real charger, internet
+        - Simulated charger
+        - Demo charger in the app
+        - No charger involved
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Phone, system version and app build
+      placeholder: Vivo V2311, Android 15, test APK of 24 Dec
+  - type: textarea
+    id: details
+    attributes:
+      label: Diagnostics report, logs or screenshots
+      description: In the app, open Support > Self diagnostics to get the report.
